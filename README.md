@@ -1,41 +1,26 @@
-## Hello, I'm Olan Yusuf
+## Olanrewaju (Olan) Yusuf
 
-I'm a versatile and self-driven Multi-Cloud DevOps engineer with a proven track record in automating and optimizing mission-critical deployments across Azure, AWS, and GCP. My journey in the tech world began as a software developer, and today, I'm fully immersed in the role of a Cloud DevOps engineer.
+I build automation and AI tools for public sector teams, with a focus on infrastructure and water services. Most of my work is on Microsoft Power Platform, Copilot Studio, SharePoint and Azure.
 
-### About Me
+📍 Ottawa, Canada
 
-- 🌟 I thrive on continuous learning and growth.
-- 🎓 I hold a bachelor's degree in computer science.
-- 📚 I also have a postgraduate degree in Applied Artificial Intelligence Solutions.
+### What I've worked on
 
-### What I Bring to the Table
+- **Municipal water services (City of Ottawa):** SharePoint and Power Automate systems for Infrastructure and Water Services, now Power Apps and Power Automate solutions in Applications Management
+- **Ontario Treasury Board Secretariat:** SharePoint 2013 to SharePoint Online migration, Emergency Management Operations system, FOI tracker
+- **Cloud and DevOps:** CI/CD pipelines, Terraform, Ansible and Kubernetes on Azure and AWS
 
-- 💻 **Development**: I started as a software developer, giving me a deep understanding of the software development lifecycle.
-- ☁️ **Cloud Expertise**: I specialize in Azure, AWS, and GCP, bringing extensive experience in automating and optimizing cloud deployments.
-- 🚀 **DevOps**: I'm passionate about DevOps practices, enabling teams to work efficiently and deliver high-quality software.
-- 🤖 **AI Enthusiast**: My postgraduate degree in Applied Artificial Intelligence Solutions reflects my interest in cutting-edge technologies.
-- 📈 **Lifelong Learner**: I'm committed to staying up-to-date with the latest industry trends and tools.
+### Projects
 
-### Connect with Me
+- [SignalLens](https://signallens.live): stock intelligence and watchlist platform
+- [Forex Bollinger strategy](https://github.com/olanyusuf/forex-bollinger-strategy): backtest of a breakout signal on 8 currency pairs, 2005 to 2026, with out-of-sample testing
+- [Customer segmentation](https://github.com/olanyusuf/customer-segmentation-kmeans): K-Means segmentation of mall customers into 6 marketing segments
 
-Let's connect and collaborate on exciting projects. Feel free to reach out for discussions, questions, or just to say hello!
+### Background
 
-[LinkedIn](https://www.linkedin.com/in/olanrewaju-yusuf) | [Twitter](https://twitter.com/) | [Portfolio Website](https://#)
+B.Sc. Computer Science (Babcock University) · Postgraduate Diploma, Applied AI Solutions Development (George Brown College) · Linux Foundation LFS250
 
-Happy coding! 🚀
+### Get in touch
 
-
-<!--
-**yusuflanre/yusuflanre** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Open to public sector automation projects and collaboration.
+[LinkedIn](https://www.linkedin.com/in/olan-y/) · [GitHub](https://github.com/olanyusuf)
