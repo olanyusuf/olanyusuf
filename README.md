@@ -15,7 +15,12 @@ Software engineer. I build applications, automation and AI tools on Microsoft 36
 
 **Government**
 - City of Ottawa: Power Apps and Power Automate solutions in Applications Management; SharePoint and Power Automate work for Infrastructure and Water Services
-- St. Lawrence Parks Commission: Power BI reporting on Snowflake booking and financial data; Power Platform and Copilot Studio automation
+- St. Lawrence Parks Commission:
+  - Copilot Studio agents answering finance, HR and communications questions for staff
+  - AI-assisted purchase requisitions: vendor quotes extracted and turned into purchase orders with Copilot Studio and Power Automate
+  - P-Card reconciliation agent in Microsoft Teams, with a Power Automate flow that generates and emails the reconciliation
+  - Automated quarterly risk register tracking that reminds directors and updates status when they confirm
+  - Power BI reporting on Snowflake booking and financial data
 - Ontario Public Service (Treasury Board Secretariat): SharePoint Online migration and SharePoint business applications
 
 **Private sector**
