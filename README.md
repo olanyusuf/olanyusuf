@@ -24,8 +24,12 @@ Software engineer. I build applications, automation and AI tools on Microsoft 36
 - Ontario Public Service (Treasury Board Secretariat): SharePoint Online migration and SharePoint business applications
 
 **Private sector**
-- Adler Technologies: cloud support on Azure and AWS, including Terraform, Kubernetes, access control and monitoring
-- Gatatransport: CI/CD pipelines and cloud infrastructure with Terraform
+- Gatatransport:
+  - Built and maintained CI/CD pipelines in GitLab
+  - Provisioned and managed cloud infrastructure with Terraform, and automated routine infrastructure tasks
+  - Set up infrastructure monitoring and supported security and compliance requirements
+  - Developed web applications and API endpoints
+  - Automated document workflows with SharePoint and Power Platform
 - Citrans Global: cloud support and AWS deployment automation
 
 **Consulting**
