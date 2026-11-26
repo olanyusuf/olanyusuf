@@ -1,14 +1,30 @@
 ## Olanrewaju (Olan) Yusuf
 
-I build automation and AI tools for public sector teams, with a focus on infrastructure and water services. Most of my work is on Microsoft Power Platform, Copilot Studio, SharePoint and Azure.
+Software engineer. I build applications, automation and AI tools on Microsoft 365, Power Platform and Azure, with a background in cloud infrastructure and DevOps. B.Sc. in Computer Science and a postgraduate diploma in applied AI.
 
 📍 Ottawa, Canada
 
-### What I've worked on
+### What I work with
 
-- **Municipal water services (City of Ottawa):** SharePoint and Power Automate systems for Infrastructure and Water Services, now Power Apps and Power Automate solutions in Applications Management
-- **Ontario Treasury Board Secretariat:** SharePoint 2013 to SharePoint Online migration, Emergency Management Operations system, FOI tracker
-- **Cloud and DevOps:** CI/CD pipelines, Terraform, Ansible and Kubernetes on Azure and AWS
+- **Languages:** Python, JavaScript, SQL, PowerShell, Bash
+- **Microsoft platform:** Power Apps, Power Automate, Copilot Studio, SharePoint, Power BI
+- **Cloud and DevOps:** Azure, AWS, Terraform, Kubernetes, Docker, Ansible, CI/CD (GitLab, Jenkins)
+- **Data and ML:** pandas, scikit-learn, Snowflake
+
+### Experience
+
+**Government**
+- City of Ottawa: Power Apps and Power Automate solutions in Applications Management; SharePoint and Power Automate work for Infrastructure and Water Services
+- St. Lawrence Parks Commission: Power BI reporting on Snowflake booking and financial data; Power Platform and Copilot Studio automation
+- Ontario Public Service (Treasury Board Secretariat): SharePoint Online migration and SharePoint business applications
+
+**Private sector**
+- Adler Technologies: cloud support on Azure and AWS, including Terraform, Kubernetes, access control and monitoring
+- Gatatransport: CI/CD pipelines and cloud infrastructure with Terraform
+- Citrans Global: cloud support and AWS deployment automation
+
+**Consulting**
+- Push Techs: Microsoft 365 and Power Platform work for small businesses
 
 ### Projects
 
@@ -16,11 +32,11 @@ I build automation and AI tools for public sector teams, with a focus on infrast
 - [Forex Bollinger strategy](https://github.com/olanyusuf/forex-bollinger-strategy): backtest of a breakout signal on 8 currency pairs, 2005 to 2026, with out-of-sample testing
 - [Customer segmentation](https://github.com/olanyusuf/customer-segmentation-kmeans): K-Means segmentation of mall customers into 6 marketing segments
 
-### Background
+### Education
 
 B.Sc. Computer Science (Babcock University) · Postgraduate Diploma, Applied AI Solutions Development (George Brown College) · Linux Foundation LFS250
 
 ### Get in touch
 
-Open to public sector automation projects and collaboration.
+Open to software engineering, automation and AI roles, and to collaboration.
 [LinkedIn](https://www.linkedin.com/in/olan-y/) · [GitHub](https://github.com/olanyusuf)
